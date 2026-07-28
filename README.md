@@ -1,3 +1,6 @@
+<img width="1024" height="434" alt="image" src="https://github.com/user-attachments/assets/578844ec-11de-428d-80e9-968a3a0e3644" />
+
+
 # csv-deduper-cli
 
 `csv-deduper-cli` is a command-line utility for removing duplicate rows from CSV files using Python 3.12 and Polars. It uses Polars' Lazy API with streaming execution to process CSV files larger than available memory by reading from and writing directly to disk.
